@@ -1,0 +1,261 @@
+body {
+    background-image: url('/images/computer-programing.jpg');
+    background-size: auto;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+#aderet {
+    width: 4px;
+    height: auto;
+    border-radius: 10px;
+    margin-left: 15px;
+}
+
+#logo {
+    filter: invert(100%);
+
+    width: auto;
+    height: 30px;
+    border-radius: 10px;
+    margin-left: 10px;
+}
+
+
+
+#buttons-container,
+#buttons-container button {
+    backdrop-filter: blur(16px) saturate(200%);
+
+    width: auto;
+    height: 50px;
+    border-radius: 30px;
+    border: 1px solid transparent;
+    background-color: transparent;
+    color: rgba(255, 255, 255, 0.6);
+    font-size: medium;
+    /* font-weight: bold; */
+    display: flex;
+    align-items: center;
+}
+
+#buttons-container #btn1 {
+    font-weight: bold;
+    cursor: pointer;
+    color: white;
+    margin-right: 10px;
+    margin-left: 30px;
+}
+
+#btn2 {
+    cursor: pointer;
+    margin-right: 10px;
+    margin-left: 10px;
+}
+
+#btn3 {
+    cursor: pointer;
+    margin-right: 10px;
+    margin-left: 10px;
+}
+
+#btn4 {
+    cursor: pointer;
+    margin-right: 10px;
+    margin-left: 10px;
+}
+
+#buttons-container #wallet {
+    font-size: small;
+    font-weight: bold;
+    height: 35px;
+    cursor: pointer;
+    color: white;
+    margin-right: 10px;
+    margin-left: auto;
+    background-color: rgba(255, 255, 255, 0.3);
+    padding: 10px;
+}
+
+#center-board {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: grid;
+    place-items: center;
+    font-family: "Century Gothic";
+}
+
+#eth {
+    backdrop-filter: blur(16px) saturate(200%);
+    border-radius: 30px;
+    width: 500px;
+    height: 300px;
+    padding-bottom: 30px;
+    padding-top: 50px;
+    margin-bottom: 7px;
+    background-color: rgba(255, 255, 255, 0.1);
+    display: grid;
+    place-items: center;
+}
+
+#pol {
+    backdrop-filter: blur(15px) saturate(200%);
+    border-radius: 30px;
+    width: 500px;
+    height: auto;
+    padding-bottom: 20px;
+    background-color: rgba(255, 255, 255, 0.1);
+    display: grid;
+    place-items: center;
+}
+
+#switch {
+    filter: invert(100%);
+    height: 30px;
+    width: 30px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+#switch-button {
+    border-color: transparent;
+    backdrop-filter: blur(15px) saturate(200%);
+    height: 50px;
+    width: 50px;
+    cursor: pointer;
+    position: absolute;
+    top: 63%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: transparent;
+    border-radius: 50px;
+    z-index: +1;
+
+}
+
+#eth-main-row {
+    color: white;
+    display: flex;
+}
+
+#eth-second-row {
+    color: rgba(255, 255, 255, 0.377);
+    display: flex;
+    margin-top: 10px;
+}
+
+#est-val {
+    margin-left: 300px;
+}
+
+#pol-main-row {
+    color: white;
+    display: flex;
+}
+
+#Connect-wallet {
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+}
+
+h5 {
+    margin-left: 30px;
+    justify-self: stretch;
+    color: rgba(255, 255, 255, 0.653);
+}
+
+p {
+    margin-top: 10px;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.3);
+}
+
+#crpt-logo {
+    margin-right: 10px;
+}
+
+#Eth-logo {
+    border-radius: 15px;
+    width: 20px;
+    height: 30px;
+}
+
+#Pol-logo {
+    border-radius: 15px;
+    width: 30px;
+    height: 30px;
+}
+
+#crpt-name {
+    font-size: large;
+    font-weight: bold;
+    margin-right: 10px;
+    padding: 6px;
+}
+
+#poligon {
+    background-color: rgb(134, 100, 237);
+    margin-right: 10px;
+    padding: 5px;
+    border-radius: 30px;
+    height: 15px;
+    margin-top: 5px;
+    font-size: small;
+}
+
+#v {
+    box-sizing: border-box;
+    border-style: solid;
+    border-color: white;
+    border-width: 0px 2px 2px 0px;
+    transform: rotate(45deg);
+    width: 2px;
+    height: 2px;
+    margin-right: 200px;
+    margin-top: 10px;
+    padding: 3px;
+}
+
+#price {
+    font-weight: bold;
+    font-size: 30px;
+    margin-left: 20px;
+}
+
+
+
+#value {
+    cursor: not-allowed;
+    font-family: "Century Gothic";
+    color: rgba(255, 255, 255, 0.386);
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 30px;
+    border-color: transparent;
+    width: 300px;
+    height: 40px;
+    font-size: 15px;
+    font-weight: bold;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+#Connect-wallet {
+    font-family: "Century Gothic";
+    font-weight: bold;
+    color: white;
+    background-color: cornflowerblue;
+    border-radius: 30px;
+    border-color: transparent;
+    width: 300px;
+    height: 50px;
+    font-size: 15px;
+}
